@@ -1,0 +1,36 @@
+{
+  "image": "samples/01-clean-receipt.png",
+  "raw_model_answer": "{\n    \"store\": \"TOKO MAKMUR\",\n    \"items\": [\n        {\"name\": \"Beras 5kg\", \"qty\": 1, \"price\": 65000, \"expiry\": null, \"uncertain\": false},\n        {\"name\": \"Telur 1kg\", \"qty\": 2, \"price\": 28000, \"expiry\": null, \"uncertain\": false},\n        {\"name\": \"Susu UHT 1L\", \"qty\": 1, \"price\": 18500, \"expiry\": null, \"uncertain\": false}\n    ],\n    \"total\": 139500,\n    \"currency\": \"000\"\n}",
+  "result": {
+    "store": "TOKO MAKMUR",
+    "items": [
+      {
+        "name": "Beras 5kg",
+        "qty": 1,
+        "price": 65000,
+        "expiry": null,
+        "uncertain": false
+      },
+      {
+        "name": "Telur 1kg",
+        "qty": 2,
+        "price": 28000,
+        "expiry": null,
+        "uncertain": false
+      },
+      {
+        "name": "Susu UHT 1L",
+        "qty": 1,
+        "price": 18500,
+        "expiry": null,
+        "uncertain": false
+      }
+    ],
+    "total": 139500,
+    "currency": "000",
+    "use_first": [],
+    "needs_human_check": []
+  },
+  "corrections": [],
+  "warnings": []
+}

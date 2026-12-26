@@ -1,0 +1,40 @@
+{
+  "image": "samples/03-blurry-receipt.png",
+  "raw_model_answer": "{\n    \"store\": null,\n    \"items\": [\n        {\n            \"name\": \"Nasi bungkus\",\n            \"qty\": 2,\n            \"price\": 15000,\n            \"expiry\": null,\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Es teh\",\n            \"qty\": 2,\n            \"price\": 5000,\n            \"expiry\": null,\n            \"uncertain\": false\n        },\n        {\n            \"name\": \"Kerupuk\",\n            \"qty\": 1,\n            \"price\": null,\n            \"expiry\": null,\n            \"uncertain\": true\n        }\n    ],\n    \"total\": 40000,\n    \"currency\": \"IDR\"\n}",
+  "result": {
+    "store": null,
+    "items": [
+      {
+        "name": "Nasi bungkus",
+        "qty": 2,
+        "price": 15000,
+        "expiry": null,
+        "uncertain": false
+      },
+      {
+        "name": "Es teh",
+        "qty": 2,
+        "price": 5000,
+        "expiry": null,
+        "uncertain": false
+      },
+      {
+        "name": "Kerupuk",
+        "qty": 1,
+        "price": null,
+        "expiry": null,
+        "uncertain": true
+      }
+    ],
+    "total": 40000,
+    "currency": "IDR",
+    "use_first": [],
+    "needs_human_check": [
+      "Kerupuk"
+    ]
+  },
+  "corrections": [],
+  "warnings": [
+    "Kerupuk: no readable price"
+  ]
+}

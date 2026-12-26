@@ -1,0 +1,24 @@
+{
+  "image": "samples/02-food-label.png",
+  "raw_model_answer": "{\n    \"store\": null,\n    \"items\": [\n        {\n            \"name\": \"YOGURT PLAIN\",\n            \"qty\": 1,\n            \"price\": 32000,\n            \"expiry\": \"2027-01-03\",\n            \"uncertain\": false\n        }\n    ],\n    \"total\": 32000,\n    \"currency\": \"Rp\"\n}",
+  "result": {
+    "store": null,
+    "items": [
+      {
+        "name": "YOGURT PLAIN",
+        "qty": 1,
+        "price": 32000,
+        "expiry": "2027-01-03",
+        "uncertain": false
+      }
+    ],
+    "total": 32000,
+    "currency": "Rp",
+    "use_first": [
+      "YOGURT PLAIN"
+    ],
+    "needs_human_check": []
+  },
+  "corrections": [],
+  "warnings": []
+}
